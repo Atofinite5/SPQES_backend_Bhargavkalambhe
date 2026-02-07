@@ -1,0 +1,26 @@
+{
+  "_id": "60d5ec49f1b2c8b1f8c8e1a1",
+  "provider_id": "PROV-12345",
+  "input_data": {
+    "years_of_experience": 4.5,
+    "completed_projects": 12,
+    "primary_skill_level": "Advanced",
+    "client_rating": 4.8,
+    "profile_completeness": 95.0
+  },
+  "evaluation_result": {
+    "quality_score": 82.2,
+    "quality_category": "High",
+    "breakdown": {
+      "experience_score": 15.0,
+      "projects_score": 15.0,
+      "skill_score": 15.0,
+      "rating_score": 19.2,
+      "profile_score": 9.5
+    }
+  },
+  "metadata": {
+    "version": "1.0",
+    "timestamp": "2023-10-27T10:00:00Z"
+  }
+}
